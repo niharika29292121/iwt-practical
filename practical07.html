@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+</head>
+<body>
+<h2>College Student Registration</h2>
+<p>Enter your details for registration.</p>
+<form>
+<table border="1" width="100%" cellpadding="2" cellspacing="0">
+<tr><td colspan="2"><b>Personal Details</b></td></tr>
+<tr><td>Name:<br><input type="text" name="name" required></td><td>Email:<br><input type="email" name="email" required></td></tr>
+<tr><td>Password:<br><input type="password" name="password" required></td><td>Birth Date:<br><input type="date" name="dob"></td></tr>
+<tr><td>Mobile:<br><input type="tel" name="phone" maxlength="10"></td><td>Gender:<br><input type="radio" name="gender" value="Male">Male <input type="radio" name="gender" value="Female">Female</td></tr>
+<tr><td>Blood Group:<br><select name="blood"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></td><td>Alternate Contact:<br><input type="tel" name="alternate"></td></tr>
+<tr><td colspan="2"><b>Educational Details</b></td></tr>
+<tr><td>Course:<br><select name="course"><option>B.Tech</option><option>BCA</option><option>BBA</option><option>B.Sc</option><option>B.Com</option></select></td><td>Department:<br><select name="department"><option>Computer Science</option><option>IT</option><option>Electronics</option><option>Mechanical</option><option>Civil</option></select></td></tr>
+<tr><td>Study Year:<br><select name="year"><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Fourth Year</option></select></td><td>Qualification:<br><input type="text" name="qualification" placeholder="Class 12"></td></tr>
+<tr><td>Nationality:<br><input type="text" name="nationality" value="Indian"></td><td>Admission:<br><select name="admission"><option>Regular</option><option>Management Quota</option><option>Transfer</option></select></td></tr>
+<tr><td colspan="2"><b>Contact and Address</b></td></tr>
+<tr><td>City:<br><input type="text" name="city"></td><td>State:<br><select name="state"><option>Punjab</option><option>Haryana</option><option>Delhi</option><option>Himachal Pradesh</option><option>Uttar Pradesh</option><option>Rajasthan</option><option>Other</option></select></td></tr>
+<tr><td colspan="2">Address: <input type="text" name="address" size="25"> PIN: <input type="text" name="pincode" size="6" maxlength="6"></td></tr>
+<tr><td colspan="2"><b>Personal Interests</b><br><input type="checkbox" name="interest" value="Coding">Coding <input type="checkbox" name="interest" value="Reading">Reading <input type="checkbox" name="interest" value="Sports">Sports <input type="checkbox" name="interest" value="Music">Music <input type="checkbox" name="interest" value="Travel">Travel</td></tr>
+<tr><td colspan="2">About Yourself:<br><textarea name="about" rows="2" cols="35"></textarea></td></tr>
+<tr><td colspan="2"><input type="checkbox" name="confirm" required>I confirm that the information is correct.</td></tr>
+<tr><td colspan="2"><button type="submit">Submit</button> <button type="reset">Clear</button></td></tr>
+</table>
+</form>
+<p>&copy; 2026 College Student Portal</p>
+</body>
+</html>
+

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+</head>
+<body>
+
+<h1> Student Registration</h1>
+<p>Fill in your personal and academic details.</p>
+<hr>
+
+<form>
+<table border="1" cellpadding="5" width="100%">
+
+<tr>
+<td colspan="2"><h3>1. Personal Details</h3></td>
+</tr>
+
+<tr>
+<td>Name:<br>
+<input type="text" name="name" required></td>
+
+<td>Email:<br>
+<input type="email" name="email" required></td>
+</tr>
+
+<tr>
+<td>Password:<br>
+<input type="password" name="password" required></td>
+
+<td>Date of Birth:<br>
+<input type="date" name="dob"></td>
+</tr>
+
+<tr>
+<td>Gender:<br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</td>
+
+<td>Phone Number:<br>
+<input type="tel" name="phone"></td>
+</tr>
+
+<tr>
+<td colspan="2"><h3>2. Academic Details</h3></td>
+</tr>
+
+<tr>
+<td>Course:<br>
+<select name="course">
+<option>B.Tech</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Sc</option>
+</select></td>
+
+<td>Department:<br>
+<select name="department">
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Mechanical Engineering</option>
+</select></td>
+</tr>
+
+<tr>
+<td>Academic Year:<br>
+<select name="year">
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Fourth Year</option>
+</select></td>
+
+<td>Nationality:<br>
+<input type="text" name="nationality" value="Indian"></td>
+</tr>
+
+<tr>
+<td colspan="2"><h3>3. Residential Details</h3></td>
+</tr>
+
+<tr>
+<td>City:<br>
+<input type="text" name="city"></td>
+
+<td>State:<br>
+<select name="state">
+<option>Punjab</option>
+<option>Haryana</option>
+<option>Delhi</option>
+<option>Other</option>
+</select></td>
+</tr>
+
+<tr>
+<td colspan="2">Address:<br>
+<textarea name="address" rows="2" cols="40"></textarea>
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><h3>4. Hobbies</h3>
+<input type="checkbox" name="hobby" value="Coding"> Coding
+<input type="checkbox" name="hobby" value="Reading"> Reading
+<input type="checkbox" name="hobby" value="Sports"> Sports
+<input type="checkbox" name="hobby" value="Music"> Music
+</td>
+</tr>
+
+<tr>
+<td colspan="2">About Yourself:<br>
+<textarea name="about" rows="3" cols="40"></textarea>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<input type="checkbox" required>
+I confirm that the information is correct.
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<button type="submit">Submit</button>
+<button type="reset">Clear</button>
+</td>
+</tr>
+
+</table>
+</form>
+
+<hr>
+<p>Copyright &copy; 2026 College Registration Portal</p>
+
+</body>
+</html>
