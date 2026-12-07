@@ -1,0 +1,39 @@
+# Personal Profile Webpage
+
+## About
+A basic personal profile webpage created using HTML5 to demonstrate HTML document structure, text formatting, images, hyperlinks, and different HTML elements.
+
+## Concepts Used
+- HTML5 document structure
+- Headings (`h1`, `h2`, `h4`)
+- Paragraphs (`p`)
+- Text formatting (`i`)
+- Images (`img`)
+- Hyperlinks (`a`)
+- Line breaks (`br`)
+- Horizontal lines (`hr`)
+- HTML entities (`&nbsp;`)
+- HTML comments (`<!-- -->`)
+
+## Attributes Used
+- `lang`
+- `charset`
+- `name`
+- `content`
+- `src`
+- `alt`
+- `height`
+- `align`
+- `href`
+
+## Sections
+- Introduction
+- Educational Background
+- My Goals
+- My Strengths
+- My Hobbies
+- My Projects
+- Contact Me
+
+## Technology
+- HTML5
