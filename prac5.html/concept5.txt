@@ -1,0 +1,33 @@
+# Chitkara University – Course Information Webpage
+
+## About
+A basic university course information webpage created using HTML5 to display courses, eligibility, fee structure, and learning outcomes.
+
+## Concepts Used
+- HTML5 document structure
+- Navigation links (`nav`, `a`)
+- Ordered and unordered lists (`ol`, `ul`, `li`)
+- Text formatting (`b`, `i`)
+- Headings and paragraphs
+- HTML entities (`&#20;`)
+- Tables and tabular data
+- Footer and contact links
+
+## Table Tags Used
+- `<table>` – Creates a table
+- `<thead>` – Defines the table header
+- `<tbody>` – Groups table body content
+- `<tr>` – Creates a table row
+- `<th>` – Defines header cells
+- `<td>` – Defines data cells
+
+## Other Attributes
+- `lang`
+- `charset`
+- `name`
+- `content`
+- `href`
+- `border`
+
+## Technology
+- HTML5

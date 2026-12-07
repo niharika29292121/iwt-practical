@@ -1,0 +1,35 @@
+# ABC College Annual Fest 2026 Webpage
+
+## About
+A college annual fest webpage created using HTML5 to showcase event information, student activities, images, audio, and videos.
+
+## Concepts Used
+- HTML5 document structure
+- Semantic elements (`header`, `nav`, `main`, `section`, `footer`)
+- Headings and paragraphs
+- Navigation links (`a`)
+- Images and image captions
+- Audio and video embedding
+- HTML5 media controls
+- HTML entities (`&nbsp;`)
+- Line breaks (`br`)
+
+## Media Tags Used
+- `<img>` – Displays images
+- `<figure>` – Groups media content
+- `<figcaption>` – Adds image captions
+- `<audio>` – Embeds audio
+- `<source>` – Specifies media source
+- `<video>` – Embeds videos
+
+## Metadata and Other Tags
+- `<meta>` – Defines webpage metadata
+- `<title>` – Sets webpage title
+- `<link>` – Connects favicon
+- `<h1>`, `<h2>`, `<p>` – Content formatting
+
+## Attributes Used
+`charset`, `name`, `content`, `href`, `rel`, `type`, `src`, `alt`, `height`, `width`, `controls`, `style`
+
+## Technology
+- HTML5
