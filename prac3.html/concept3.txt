@@ -1,0 +1,26 @@
+# CSE Department Webpage
+
+## About
+A basic Computer Science and Engineering Department webpage created using HTML5 semantic elements to organize departmental information.
+
+## Concepts Used
+- Semantic HTML5 elements
+- Page structure and organization
+- Navigation links
+- Lists (`ul`, `li`)
+- Text formatting (`b`, `i`)
+- Images (`img`)
+- Hyperlinks (`a`)
+- Headings and paragraphs
+- HTML sections and articles
+
+## Semantic Tags Used
+- `<header>` – Page heading
+- `<nav>` – Navigation links
+- `<section>` – Groups related content
+- `<article>` – Independent content
+- `<aside>` – Additional information
+- `<footer>` – Contact details
+
+## Technology
+- HTML5
