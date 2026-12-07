@@ -1,0 +1,25 @@
+# Student Registration Portal
+
+## About
+A student registration form created using HTML5 to collect personal, contact, residential, and academic information.
+
+## Concepts Used
+- HTML5 document structure
+- Forms and form elements
+- Input types (text, email, tel, password, number, radio, checkbox, submit, reset)
+- Labels and placeholders
+- Dropdown menus (`select`, `option`)
+- Textarea for address
+- Tables for form layout
+- Table attributes (`colspan`, `cellpadding`, `cellspacing`)
+- Input validation (`min`, `max`, `step`)
+- Form controls and data grouping
+
+## Tags Used
+`form`, `table`, `tr`, `td`, `label`, `input`, `select`, `option`, `textarea`, `br`, `h1`, `h3`, `h4`
+
+## Attributes Used
+`type`, `id`, `name`, `value`, `for`, `placeholder`, `size`, `min`, `max`, `step`, `rows`, `cols`, `colspan`, `border`
+
+## Technology
+- HTML5

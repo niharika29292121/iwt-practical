@@ -1,0 +1,26 @@
+# ABC College – Online Courses
+
+## About
+An HTML5 college website that provides information about courses, topics covered, learning outcomes, benefits, and contact details.
+
+## Concepts Used
+- HTML5 document structure
+- Semantic elements (`header`, `nav`, `main`, `section`, `article`, `footer`)
+- Navigation using hyperlinks
+- Headings and paragraphs
+- Ordered and unordered content using lists
+- Adding images to web pages
+- Metadata and favicon
+- Text formatting using `strong`
+- HTML entities (`&copy;`)
+- Accessibility using `aria-label`
+- Element identification using `id`
+
+## Tags Used
+`html`, `head`, `meta`, `title`, `link`, `body`, `header`, `nav`, `a`, `main`, `section`, `article`, `h1`, `h2`, `h3`, `h4`, `p`, `ul`, `li`, `img`, `strong`, `footer`
+
+## Attributes Used
+`lang`, `charset`, `name`, `content`, `href`, `rel`, `type`, `aria-label`, `id`, `src`, `height`, `align`
+
+## Technology
+- HTML5

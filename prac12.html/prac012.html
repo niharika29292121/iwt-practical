@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f1f3f7;color:#263445}
+header{background:#102b50;color:white;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:22px;margin:0}
+nav a{color:white;text-decoration:none;margin:7px;font-size:12px}
+.banner{text-align:center;background:#dce9f6;color:#173b68;padding:9px;font-weight:bold}
+.container{display:grid;grid-template-columns:28% 72%;padding:10px}
+.profile{background:#e3edf7;padding:12px;text-align:center}
+.avatar{width:85px;height:85px;border-radius:50%;background:#24558a;color:white;display:flex;align-items:center;justify-content:center;font-size:36px;margin:5px auto}
+.profile h2{color:#173b68;margin:7px}
+.profile p{font:12px Georgia;margin:7px}
+button{background:#174b86;color:white;border:0;padding:8px;width:90%;border-radius:5px}
+.content{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-left:9px}
+.card{padding:11px;border-radius:7px;background:white}
+.card h3,.bottom-card h3{color:#173b68;margin:0 0 7px;font-size:15px}
+.card p,.card li,.bottom-card p,.bottom-card li{font-size:11px;line-height:1.5}
+.about,.goals{background:#e1f0ed}
+.hobbies{background:#f5e5e8}
+.skills{background:#f7efd9}
+.education,.contact-info{background:#e7e9fa}
+.skill{display:inline-block;background:#dce8f5;padding:6px 8px;margin:3px;border-radius:12px;font-size:11px}
+.table-section{padding:10px;background:white}
+.table-section h3{color:#173b68;margin:5px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:10px}
+th{background:#173b68;color:white}
+th,td{border:1px solid #ccd5df;padding:6px;text-align:left}
+p{color:#333}
+.highlight{color:green}
+#special{color:red;font-weight:bold}
+.profile p{font-family:Georgia,serif}
+.card p{line-height:1.5}
+input[type="text"]{padding:6px}
+.bottom-content{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;padding:10px}
+.bottom-card{padding:12px;border-radius:7px;min-height:145px}
+footer{background:#102b50;color:white;text-align:center;padding:9px;font-size:11px}
+footer p{color:white}
+@media(max-width:650px){
+header{flex-direction:column;gap:9px}
+.container,.content,.bottom-content{grid-template-columns:1fr}
+.content{padding:9px 0 0}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Student Profile</h1>
+<nav><a href="#profile">Home</a><a href="#about">Profile</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></nav>
+<b>Chitkara University</b>
+</header>
+
+<div class="banner">WELCOME TO MY STUDENT PROFILE</div>
+
+<div class="container">
+<section class="profile" id="profile">
+<div class="avatar">N</div>
+<h2>Niharika</h2>
+<p>Computer Science Student</p><hr>
+<p>✉ student@example.com</p>
+<p>⌖ Chitkara University, Punjab</p>
+<p>B.Tech CSE Core</p>
+<p>First Year Student</p>
+<button>View Profile</button>
+<h3>Personal Details</h3>
+<p>Course: B.Tech</p>
+<p>Department: Computer Science</p>
+<p>Academic Year: 2026-27</p>
+</section>
+
+<div class="content">
+<section class="card about" id="about">
+<h3>About Me</h3>
+<p>I am a Computer Science student at Chitkara University. I enjoy programming, web development and learning new technologies.</p>
+</section>
+<section class="card hobbies" id="hobbies">
+<h3>My Hobbies</h3>
+<ul><li>Coding</li><li>Reading Tech Blogs</li><li>Photography</li><li>Exploring New Places</li></ul>
+</section>
+<section class="card skills">
+<h3>My Skills</h3>
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Java</span><span class="skill">Python</span><span class="skill">Problem Solving</span>
+</section>
+<section class="card education">
+<h3>Education</h3>
+<p>B.Tech - Computer Science</p><p>Chitkara University</p><p>Learning Programming and Web Design</p>
+</section>
+</div>
+</div>
+
+<section class="table-section">
+<h3>CSS Selectors Demonstrated in this Page</h3>
+<table>
+<tr><th>Selector</th><th>Example</th><th>Purpose</th><th>Effect</th></tr>
+<tr><td>Element</td><td>p</td><td>Paragraphs</td><td>Changes text color</td></tr>
+<tr><td>Class</td><td>.card</td><td>Class elements</td><td>Styles cards</td></tr>
+<tr><td>ID</td><td>#profile</td><td>Profile section</td><td>Targets profile</td></tr>
+<tr><td>Attribute</td><td>input[type="text"]</td><td>Text fields</td><td>Styles input</td></tr>
+<tr><td>Combined</td><td>.card p</td><td>Card paragraphs</td><td>Applies spacing</td></tr>
+<tr><td>Specificity</td><td>#special</td><td>ID selector</td><td>Overrides class</td></tr>
+<tr><td>Inheritance</td><td>.profile</td><td>Child elements</td><td>Inherits font</td></tr>
+</table>
+</section>
+
+<div class="bottom-content">
+<section class="bottom-card goals">
+<h3>My Learning Goals</h3>
+<ul><li>Improve programming skills</li><li>Learn HTML, CSS and Java</li><li>Practice problem solving</li><li>Build creative web projects</li><li>Explore new technologies</li></ul>
+</section>
+<section class="bottom-card future">
+<h3>Future Plans</h3>
+<p>My aim is to become a skilled software developer and build useful technology solutions.</p>
+<ul><li>Master programming languages</li><li>Develop real-world projects</li><li>Gain industry experience</li><li>Work with a leading company</li></ul>
+</section>
+<section class="bottom-card contact-info" id="contact">
+<h3>Contact Information</h3>
+<p><b>Email:</b> student@example.com</p>
+<p><b>University:</b> Chitkara University</p>
+<p><b>Course:</b> B.Tech CSE Core</p>
+<p><b>Location:</b> Punjab, India</p>
+<p><b>Profile:</b> Student Portfolio</p>
+</section>
+</div>
+
+<footer>
+<p>© 2026 Chitkara University | Student Profile</p>
+Learning Today, Leading Tomorrow
+</footer>
+</body>
+</html>

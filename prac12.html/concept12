@@ -1,0 +1,128 @@
+# STUDENT PROFILE WEBPAGE
+
+## 1. Project Overview
+
+The Student Profile webpage is a personal profile website created using HTML and Internal CSS. It presents information about a college student, including personal details, educational qualifications, technical skills, and contact information.
+
+The webpage also demonstrates different CSS concepts such as selectors, specificity, inheritance, and table styling. It uses a purple-themed design to make the profile organized and visually appealing.
+
+## 2. What the Webpage Shows
+
+The webpage contains the following sections:
+
+**1. Student Header**
+
+Displays the title "STUDENT PROFILE", a welcome message, and the student's name.
+
+**2. About Me**
+
+Introduces the student and describes their interests in technology, programming, and web development, along with their career goal.
+
+**3. Personal Information**
+
+Displays personal and academic details such as:
+- Name
+- Course
+- Year
+- Semester
+- College
+- Hobbies
+
+**4. Educational Details**
+
+Shows educational qualifications in a table, including school education and graduation, along with their institutions and current status.
+
+**5. Technical Skills**
+
+Displays the student's technical skills using styled labels, including:
+- C Programming
+- HTML
+- CSS
+- Git & GitHub
+- Problem Solving
+
+**6. CSS Selectors Demonstration**
+
+Demonstrates different types of CSS selectors:
+- Element Selector
+- Class Selector
+- ID Selector
+- Attribute Selector
+- Combined Selector
+
+It also includes text and input fields to show how different selectors apply styles to HTML elements.
+
+**7. CSS Specificity**
+
+Explains how CSS decides which style rule gets priority when multiple rules target the same element.
+
+It demonstrates the priority order:
+
+ID Selector > Class Selector > Element Selector
+
+**8. CSS Inheritance**
+
+Explains how child elements can inherit certain CSS properties, such as color and font size, from their parent elements.
+
+**9. Contact Information**
+
+Contains a contact form with fields for name, email, and message, along with a Submit button.
+
+**10. Footer**
+
+Displays a thank-you message and a short description stating that the webpage is designed using HTML and Internal CSS.
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+
+- `<html>` – Defines the HTML document.
+- `<head>` – Contains the page title and CSS styling.
+- `<title>` – Sets the webpage title.
+- `<style>` – Contains internal CSS.
+- `<body>` – Contains the visible webpage content.
+- `<div>` – Organizes content into different sections.
+- `<h1>`, `<h2>`, `<h3>` – Display headings.
+- `<p>` – Displays paragraphs.
+- `<span>` – Highlights specific text and displays skill labels.
+- `<table>`, `<tr>`, `<th>`, `<td>` – Create the educational details table.
+- `<form>` – Creates the contact form.
+- `<input>` – Creates text, email, and submit fields.
+- `<b>` – Displays bold text.
+
+### CSS Concepts and Properties
+
+- **Element Selector:** Applies styles to HTML elements such as `body`, `h1`, and `p`.
+- **Class Selector:** Applies styles using class names such as `.header`, `.section`, and `.highlight`.
+- **ID Selector:** Applies styles using unique IDs such as `#student-name` and `#footer`.
+- **Attribute Selector:** Targets input fields based on their type, such as `input[type="text"]`.
+- **Combined Selector:** Targets elements based on their relationship, such as `.section p`.
+- **Specificity:** Demonstrates how CSS determines which styling rule has priority.
+- **Inheritance:** Demonstrates how certain CSS properties pass from parent elements to child elements.
+
+Other CSS properties used include:
+- `background-color`
+- `color`
+- `font-family`
+- `font-size`
+- `font-weight`
+- `text-align`
+- `padding`
+- `margin`
+- `border`
+- `border-radius`
+- `display`
+- `width`
+- `border-collapse`
+
+The webpage also uses `nth-child(even)` to apply alternate background colors to table rows.
+
+## 4. Aim of the Project
+
+The main aim of this project is to create a personal student profile webpage using HTML and Internal CSS. It also aims to understand and demonstrate different CSS selectors, specificity, inheritance, and basic styling techniques while presenting student information in a structured and attractive format.
+
+## 5. Conclusion
+
+This project helped in understanding how HTML and CSS work together to create a well-organized webpage. It provided practical knowledge of different CSS selectors, specificity, inheritance, forms, tables, and styling properties.
+
+Overall, the Student Profile webpage demonstrates the basic concepts of web development and provides a simple way to present personal, educational, and technical information online.

@@ -1,0 +1,25 @@
+# Student Registration Form
+
+## About
+An HTML5 student registration form that collects personal, course, skills, academic, and feedback details.
+
+## Concepts Used
+- HTML5 document structure
+- Forms and form grouping (`fieldset`, `legend`)
+- Table-based form layout
+- Input types (text, email, tel, date, radio, checkbox, number)
+- Dropdown menus (`select`, `option`)
+- Textareas for feedback and address
+- Submit and reset buttons
+- Form validation using `required`, `minlength`, `maxlength`, `pattern`, `min`, `max`, and `step`
+- Labels and placeholders
+- Table attributes (`cellpadding`, `cellspacing`, `colspan`)
+
+## Tags Used
+`html`, `head`, `meta`, `title`, `body`, `h1`, `p`, `form`, `fieldset`, `legend`, `table`, `tr`, `td`, `label`, `b`, `input`, `textarea`, `select`, `option`, `br`, `button`
+
+## Attributes Used
+`lang`, `charset`, `name`, `content`, `action`, `method`, `border`, `cellpadding`, `cellspacing`, `for`, `id`, `type`, `value`, `required`, `minlength`, `maxlength`, `pattern`, `title`, `placeholder`, `min`, `max`, `step`, `rows`, `cols`, `colspan`
+
+## Technology
+- HTML5
