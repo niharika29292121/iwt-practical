@@ -1,0 +1,113 @@
+# FOODIE'S CORNER – RESPONSIVE FOOD MENU WEBPAGE
+
+## 1. Project Overview
+
+Foodie's Corner is a responsive restaurant menu webpage created using HTML and Internal CSS. It displays different food categories, menu items, prices, special offers, and restaurant information in an attractive layout.
+
+The webpage uses CSS Flexbox to arrange its elements and includes responsive design techniques to adjust the layout for smaller screens. It also demonstrates navigation links, hover effects, and different CSS styling properties.
+
+## 2. What the Webpage Shows
+
+The webpage contains the following sections:
+
+**1. Header**
+
+Displays the restaurant name "FOODIE'S CORNER" with the tagline "Fresh Food • Great Taste • Happy Moments."
+
+**2. Navigation Bar**
+
+Contains links to different sections of the webpage:
+- Home
+- Categories
+- Food Menu
+- Offers
+- Contact
+
+The navigation links allow visitors to move directly to different sections.
+
+**3. Welcome Section**
+
+Introduces Foodie's Corner and describes its food offerings, quality ingredients, and affordable prices.
+
+**4. Food Categories**
+
+Displays five food categories using styled labels:
+- Pizza
+- Burgers
+- Snacks
+- Drinks
+- Desserts
+
+**5. Food Menu**
+
+Displays nine food items using individual food cards. Each card contains an emoji representing the food, its name, a short description, its price, and a View Item link.
+
+The menu includes:
+- Cheese Pizza – ₹199
+- Classic Burger – ₹129
+- French Fries – ₹89
+- Veg Sandwich – ₹99
+- White Sauce Pasta – ₹179
+- Chocolate Cake – ₹149
+- Cold Coffee – ₹119
+- Veg Tacos – ₹159
+- Ice Cream – ₹79
+
+**6. Special Offers**
+
+Displays a weekend special discount message and the offer "Buy More, Save More!" to attract customers.
+
+**7. Restaurant Information**
+
+Displays important restaurant details in three separate boxes:
+- **Location:** Amritsar, Punjab
+- **Opening Hours:** 10:00 AM – 10:00 PM
+- **Contact:** 9876543210
+
+**8. Footer**
+
+Displays the restaurant name, the message "Good Food, Good Mood!", a freshness tagline, and copyright information.
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+
+- `<html>` – Defines the HTML document.
+- `<head>` – Contains the webpage title and CSS styling.
+- `<title>` – Sets the webpage title.
+- `<style>` – Contains Internal CSS.
+- `<body>` – Contains the visible webpage content.
+- `<div>` – Organizes content into different sections and cards.
+- `<h1>`, `<h2>`, `<h3>` – Display headings.
+- `<p>` – Displays paragraphs and descriptions.
+- `<a>` – Creates navigation links and menu buttons.
+
+### CSS Concepts and Properties
+
+**1. Universal Selector**
+
+The `*` selector applies common styles to all HTML elements, including box sizing, margin, and padding.
+
+**2. Flexbox Layout**
+
+The `display: flex` property is used to arrange navigation links, food categories, food cards, restaurant information boxes, and footer content.
+
+**3. Flexbox Alignment**
+
+Properties such as `justify-content`, `align-items`, and `gap` help align elements and maintain proper spacing.
+
+**4. Flex-Wrap**
+
+The `flex-wrap: wrap` property allows elements to move to the next line when there is not enough horizontal space.
+
+**5. Flex Sizing**
+
+The `flex: 1 1 250px` property helps food cards adjust their sizes according to the available space.
+
+**6. Hover Effects**
+
+The `:hover` pseudo-class changes the appearance of navigation links and buttons when the mouse pointer moves over them.
+
+**7. Responsive Design**
+
+A media query with `max-width: 600

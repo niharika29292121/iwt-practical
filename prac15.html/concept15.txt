@@ -1,0 +1,100 @@
+# DAILY NEWS PORTAL WEBPAGE
+
+## 1. Project Overview
+
+The Daily News Portal is a responsive news website created using HTML and Internal CSS. It provides an organized layout for displaying different categories of news, trending headlines, and quick updates.
+
+The webpage uses CSS Flexbox to arrange news cards and the sidebar. It also demonstrates responsive web design using media queries, allowing the layout to adjust according to different screen sizes.
+
+## 2. What the Webpage Shows
+
+The webpage contains the following sections:
+
+**1. Header**
+
+Displays the title "DAILY NEWS PORTAL" with the tagline "Your Daily Source of Information."
+
+**2. Navigation Bar**
+
+Contains links to different sections of the webpage:
+- Home
+- National
+- Technology
+- Sports
+- Business
+- Contact
+
+These links help visitors navigate directly to the selected news categories.
+
+**3. Breaking News Section**
+
+Displays a highlighted breaking news message to draw attention to important national and international headlines.
+
+**4. Latest News Section**
+
+Displays six news cards, each containing an emoji, a news category, a heading, and a short description.
+
+The categories include:
+- **National News:** Government announcements, important developments, and events.
+- **Technology:** Artificial intelligence, computers, and digital technology.
+- **Sports:** Cricket, football, tournaments, and sporting events.
+- **Business:** Market trends, startups, and economic developments.
+- **Education:** Examinations, admissions, and student opportunities.
+- **Environment:** Environmental protection, climate awareness, and sustainability.
+
+**5. Trending News Sidebar**
+
+Displays a list of five trending news topics, including technology developments, national headlines, sports events, education updates, and business news.
+
+It also contains a Quick Updates section with information categories such as weather, science and research, and Digital India initiatives.
+
+**6. Footer**
+
+Displays the portal name, the message "Stay Informed. Stay Updated.", contact email, and copyright information.
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+
+- `<html>` – Defines the HTML document.
+- `<head>` – Contains the webpage title, viewport meta tag, and CSS styling.
+- `<title>` – Sets the webpage title.
+- `<meta>` – Provides viewport settings for responsive design.
+- `<style>` – Contains Internal CSS.
+- `<body>` – Contains the visible webpage content.
+- `<div>` – Organizes the webpage into sections, news cards, and sidebar.
+- `<h1>`, `<h2>`, `<h3>` – Display headings.
+- `<p>` – Displays news descriptions and other text.
+- `<a>` – Creates navigation links.
+
+### CSS Concepts and Properties
+
+**1. Universal Selector**
+
+The `*` selector applies common styles to all HTML elements, including `box-sizing`, margin, and padding.
+
+**2. Flexbox Layout**
+
+The `display: flex` property is used to arrange navigation links, the main news layout, and news cards.
+
+**3. Flexbox Alignment**
+
+Properties such as `justify-content`, `align-items`, and `gap` help align elements and maintain proper spacing.
+
+**4. Flex-Wrap**
+
+The `flex-wrap: wrap` property allows navigation links and news cards to move to the next line when there is insufficient space.
+
+**5. Responsive Design**
+
+The webpage uses two media queries:
+- `max-width: 900px` – Changes the main layout into a vertical arrangement and makes the news section and sidebar occupy the full width.
+- `max-width: 600px` – Further adjusts the layout for mobile screens by stacking navigation links and news cards vertically.
+
+**6. Viewport Units**
+
+Properties such as `vw` and `vh` are used to adjust font sizes and element heights according to the screen dimensions.
+
+**7. Hover Effect**
+
+The `:hover` pseudo-class changes the navigation link color

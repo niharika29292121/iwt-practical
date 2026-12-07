@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewsHub</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial; background:#f1f4f8; color:#263449; }
+
+header {
+    background:#183653; color:white; padding:14px 5vw;
+    display:flex; justify-content:space-between;
+    align-items:center; flex-wrap:wrap;
+}
+.logo { font-size:26px; font-weight:bold; }
+.logo span { color:#ffbd59; }
+nav a { color:white; text-decoration:none; margin:7px; }
+
+.breaking { background:#e85d63; color:white; padding:10px 5vw; }
+
+.container { width:90%; max-width:900px; margin:16px auto; }
+h2 { border-left:4px solid #e85d63; padding-left:9px; margin-bottom:10px; }
+
+.featured {
+    background:white; display:flex; align-items:center;
+    gap:12px; padding:10px; border-radius:8px; margin-bottom:16px;
+}
+.featured img { width:38%; height:120px; object-fit:cover; }
+.featured h3 { margin:7px 0; }
+
+.news-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.card { background:white; border-radius:8px; overflow:hidden; }
+.card img { width:100%; height:105px; object-fit:cover; }
+.card-content { padding:10px; }
+.card h3 { font-size:16px; margin:5px 0; }
+.tag,.category { color:#e85d63; font-size:12px; font-weight:bold; }
+p { color:#657080; font-size:13px; line-height:1.5; }
+
+footer { background:#183653; color:white; text-align:center; padding:12px; margin-top:16px; }
+
+@media(max-width:900px) {
+    .container { width:94%; }
+}
+@media(max-width:600px) {
+    header { flex-direction:column; gap:10px; }
+    .featured { flex-direction:column; }
+    .featured img { width:100%; }
+    .news-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo">News<span>Hub</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">World</a>
+        <a href="#">Technology</a>
+        <a href="#">Sports</a>
+    </nav>
+</header>
+
+<div class="breaking"><b>BREAKING NEWS:</b> Latest updates from around the world.</div>
+
+<main class="container">
+<h2>Top Story</h2>
+<section class="featured">
+    <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=500" alt="News">
+    <div>
+        <span class="tag">WORLD NEWS</span>
+        <h3>Technology Is Changing The World</h3>
+        <p>Modern technology is improving education, business and communication through digital innovations.</p>
+    </div>
+</section>
+
+<h2>Latest News</h2>
+<section class="news-grid">
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Technology">
+        <div class="card-content">
+            <span class="category">TECHNOLOGY</span>
+            <h3>Artificial Intelligence Is Growing</h3>
+            <p>AI is making modern industries smarter and faster.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" alt="Business">
+        <div class="card-content">
+            <span class="category">BUSINESS</span>
+            <h3>Digital Businesses Are Expanding</h3>
+            <p>Online platforms create new business opportunities.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports">
+        <div class="card-content">
+            <span class="category">SPORTS</span>
+            <h3>Young Athletes Achieve Success</h3>
+            <p>Sports promote teamwork, fitness and confidence.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" alt="Nature">
+        <div class="card-content">
+            <span class="category">ENVIRONMENT</span>
+            <h3>Protect Our Green Planet</h3>
+            <p>Green energy helps build a cleaner future.</p>
+        </div>
+    </article>
+
+</section>
+</main>
+
+<footer>© 2026 NewsHub | All Rights Reserved</footer>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background: #fff3e8;
+}
+
+header {
+    background: #8b2500;
+    color: white;
+    text-align: center;
+    padding: 18px 8px;
+    width: 100%;
+}
+
+header h1 {
+    margin: 5px;
+    font-size: 30px;
+}
+
+header p {
+    margin: 7px;
+}
+
+nav {
+    background: #c44716;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 5px;
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.banner {
+    width: 100%;
+    background: #ffdbb8;
+    padding: 18px 12px;
+    text-align: center;
+    border-bottom: 3px solid #d77b40;
+}
+
+.banner h2 {
+    color: #8b2500;
+    margin: 5px;
+}
+
+.banner p {
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+.heading {
+    background: #ffe5cf;
+    color: #8b2500;
+    text-align: center;
+    padding: 14px;
+    margin: 0;
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+}
+
+.food-card {
+    background: white;
+    border: 2px solid #e5a77e;
+    border-radius: 12px;
+    padding: 14px 10px;
+    flex: 1 1 30%;
+    min-width: 0;
+    text-align: center;
+    box-shadow: 0 3px 7px #dfc4b1;
+}
+
+.emoji {
+    font-size: 48px;
+    margin: 5px;
+}
+
+.food-card h3 {
+    color: #8b2500;
+    margin: 8px;
+}
+
+.food-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #d34b10;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+button {
+    background: #c44716;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.special {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    width: 100%;
+    background: #ffdbb8;
+}
+
+.special-item {
+    flex: 1 1 22%;
+    min-width: 0;
+    text-align: center;
+    background: white;
+    padding: 12px 5px;
+    border: 2px solid #e5a77e;
+    border-radius: 9px;
+}
+
+.special-item h3 {
+    color: #8b2500;
+}
+
+footer {
+    background: #8b2500;
+    color: white;
+    text-align: center;
+    padding: 16px 5px;
+    width: 100%;
+}
+
+footer p {
+    margin: 6px;
+}
+
+@media (max-width: 600px) {
+    .food-card {
+        flex: 1 1 45%;
+    }
+
+    .special-item {
+        flex: 1 1 45%;
+    }
+
+    nav {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 360px) {
+    .food-card {
+        flex: 1 1 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FOODIE'S CORNER</h1>
+    <p>Fresh Food | Great Taste | Happy Moments</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Offers</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="banner">
+    <h2>Welcome to Foodie's Corner!</h2>
+    <p>
+        Discover a world of delicious food and amazing flavours.
+        We serve freshly prepared meals using quality ingredients.
+        Enjoy your favourite dishes at affordable prices
+        with a wonderful dining experience.
+    </p>
+</section>
+
+<h2 class="heading">OUR SPECIAL FOOD MENU</h2>
+
+<section class="menu">
+
+    <div class="food-card">
+        <div class="emoji">🍕</div>
+        <h3>Cheese Pizza</h3>
+        <p>Freshly baked pizza topped with melted cheese,
+        vegetables and delicious special sauce.</p>
+        <div class="price">₹199</div>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <div class="emoji">🍔</div>
+        <h3>Veg Burger</h3>
+        <p>Crispy vegetable patty with fresh lettuce,
+        cheese and tasty burger sauce.</p>
+        <div class="price">₹129</div>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <div class="emoji">🍝</div>
+        <h3>White Sauce Pasta</h3>
+        <p>Creamy pasta prepared with fresh vegetables
+        and delicious white sauce.</p>
+        <div class="price">₹179</div>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <div class="emoji">🥪</div>
+        <h3>Grilled Sandwich</h3>
+        <p>Toasted sandwich filled with cheese,
+        fresh vegetables and tasty sauces.</p>
+        <div class="price">₹99</div>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <div class="emoji">🍟</div>
+        <h3>French Fries</h3>
+        <p>Golden crispy potato fries served
+        with delicious seasoning and dip.</p>
+        <div class="price">₹89</div>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <div class="emoji">🍜</div>
+        <h3>Veg Noodles</h3>
+        <p>Hot and spicy noodles cooked with
+        fresh vegetables and special spices.</p>
+        <div class="price">₹119</div>
+        <button>Order Now</button>
+    </div>
+
+</section>
+
+<h2 class="heading">WHY CHOOSE US?</h2>
+
+<section class="special">
+
+    <div class="special-item">
+        <h3>🥗 Fresh Food</h3>
+        <p>Fresh and quality ingredients.</p>
+    </div>
+
+    <div class="special-item">
+        <h3>🚚 Fast Delivery</h3>
+        <p>Food delivered to your doorstep.</p>
+    </div>
+
+    <div class="special-item">
+        <h3>⭐ Best Taste</h3>
+        <p>Delicious meals at great prices.</p>
+    </div>
+
+    <div class="special-item">
+        <h3>❤️ Customer Care</h3>
+        <p>Your happiness is our priority.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p><b>FOODIE'S CORNER</b></p>
+    <p>Fresh Food | Great Taste | Happy Customers</p>
+    <p>©️ 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
